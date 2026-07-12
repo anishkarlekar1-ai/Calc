@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Calc — Given → To Find Solver</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="app">
+    <header>
+      <h1>Calc</h1>
+      <p class="subtitle">Paste a math problem. Get the Given data, the To Find, and the algorithm that connects them.</p>
+    </header>
+
+    <section class="input-section">
+      <textarea
+        id="problem-input"
+        placeholder="e.g. A train travels 120 km in 2 hours, then 180 km in the next 3 hours. Find its average speed for the whole journey."
+        rows="5"
+      ></textarea>
+      <button id="solve-btn">Solve</button>
+    </section>
+
+    <section id="result" class="result hidden">
+      <div class="card">
+        <h2>Given</h2>
+        <ul id="given-list"></ul>
+      </div>
+
+      <div class="card">
+        <h2>To Find</h2>
+        <p id="to-find"></p>
+      </div>
+
+      <div class="card">
+        <h2>Algorithm</h2>
+        <ol id="algorithm-list"></ol>
+      </div>
+
+      <div class="card final">
+        <h2>Final Answer</h2>
+        <p id="final-answer"></p>
+      </div>
+    </section>
+
+    <p id="status" class="status"></p>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
